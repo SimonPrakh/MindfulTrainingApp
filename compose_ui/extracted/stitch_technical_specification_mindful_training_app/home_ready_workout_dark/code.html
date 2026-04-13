@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-variant": "#353535",
+                    "inverse-on-surface": "#303030",
+                    "surface-bright": "#393939",
+                    "on-secondary-fixed": "#00201f",
+                    "on-secondary-fixed-variant": "#00504e",
+                    "on-secondary": "#003736",
+                    "error-container": "#93000a",
+                    "primary-fixed-dim": "#5adace",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "on-primary-container": "#005750",
+                    "surface-container-high": "#2a2a2a",
+                    "on-primary-fixed-variant": "#00504a",
+                    "primary-fixed": "#79f7ea",
+                    "on-tertiary-container": "#4d4c4c",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container": "#1f1f1f",
+                    "surface-container-highest": "#353535",
+                    "outline": "#869491",
+                    "on-background": "#e2e2e2",
+                    "secondary-fixed-dim": "#77d6d3",
+                    "secondary": "#77d6d3",
+                    "on-secondary-container": "#c6fffd",
+                    "inverse-surface": "#e2e2e2",
+                    "on-tertiary": "#313030",
+                    "on-primary": "#003733",
+                    "primary-container": "#4fd1c5",
+                    "on-error": "#690005",
+                    "background": "#131313",
+                    "secondary-fixed": "#94f2f0",
+                    "secondary-container": "#007d7b",
+                    "on-tertiary-fixed-variant": "#474646",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#131313",
+                    "tertiary": "#dcd9d8",
+                    "tertiary-container": "#c0bdbd",
+                    "on-surface": "#e2e2e2",
+                    "surface-dim": "#131313",
+                    "primary": "#6feee1",
+                    "surface-tint": "#5adace",
+                    "on-primary-fixed": "#00201d",
+                    "inverse-primary": "#006a63",
+                    "on-surface-variant": "#bbc9c7",
+                    "surface-container-low": "#1b1b1b",
+                    "error": "#ffb4ab",
+                    "outline-variant": "#3c4947",
+                    "on-tertiary-fixed": "#1c1b1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "2xl": "1rem",
+                    "3xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #E2E2E2;
+            font-family: 'Inter', sans-serif;
+        }
+        .aqua-gradient {
+            background: linear-gradient(135deg, #4FD1C5 0%, #319795 100%);
+        }
+        .glass-header {
+            background: rgba(19, 19, 19, 0.6);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-header shadow-[0_40px_60px_-15px_rgba(79,209,197,0.08)]">
+<div class="flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close up professional portrait of a fitness instructor with calm expression in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp2A9qgZqb-nEOU5SmtvJD2XgdTwds3-Yax_nBTVdUW5VcNHpeJbbR7C55CMGjU3CPVAY0-QngdES9tsixHOFiuD0ut9mHxJtJQs0HJYD4yoJSe9dGbeL8U-W6e6n8Gm2GIMHo9McksxHNrh7lPD6_ZMS-pRFUpC1ta_OflwrbS3KO-0QiZ4jFWqrpAxRwJt6J593s0Bj-VRhMYJiTxNSFfyB6HG5aNJw1uQk7sJ1Uoqdt96Qe1awqgvBVOIuyaM2Cxjb_Q-z5kHE"/>
+</div>
+</div>
+<h1 class="text-xl font-bold text-[#E2E2E2] font-headline tracking-tight">Mindful Precision</h1>
+<div class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-[#393939] transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[#4FD1C5]">settings</span>
+</div>
+</div>
+</header>
+<main class="mt-20 px-6 space-y-8">
+<!-- Segmented Control -->
+<nav class="flex p-1 bg-surface-container rounded-2xl">
+<button class="flex-1 py-3 px-4 text-sm font-semibold rounded-xl aqua-gradient text-on-primary transition-transform active:scale-95">
+                Готовая тренировка
+            </button>
+<button class="flex-1 py-3 px-4 text-sm font-semibold rounded-xl text-on-surface-variant hover:text-on-surface transition-colors">
+                Свободное упражнение
+            </button>
+</nav>
+<!-- Hero Section: Create Workout -->
+<section class="relative overflow-hidden rounded-3xl p-8 min-h-[220px] flex flex-col justify-between">
+<div class="absolute inset-0 z-0 opacity-20">
+<img class="w-full h-full object-cover" data-alt="abstract peaceful movement of fabric in deep teal water with soft highlights and organic flow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ol43lLTTXo5wOAWVZ9nm_EuusGGYNwUPccUmfvSt8RKOpsi9uTDUTTrO6k8Rgeht2Dpy4U9aj7G1ru4aQBRIJ2M9vDD0un6DR9PQa4BzDzU5Aqo8NoXPK7Sj9NYsiWDQsur9GOnkXv6VgMX39btWmkQoLMC_7CPaSjWy2Q0s5NhmIN9HrOtSpGpOU5HsYTWld3wMNetIxlikAYZ153qQDSwcOptKzuIkHICUCspNS2ZUtssz13xowluNpiMrOI2SMM5pOAFFskw"/>
+</div>
+<div class="absolute inset-0 z-0 aqua-gradient opacity-10"></div>
+<div class="relative z-10">
+<h2 class="text-2xl font-extrabold font-headline text-on-surface mb-2 tracking-tight">Составить тренировку</h2>
+<p class="text-on-surface-variant text-sm max-w-[200px] leading-relaxed">Персонализируйте свой путь к гармонии тела и разума</p>
+</div>
+<button class="relative z-10 mt-6 w-fit aqua-gradient text-on-primary px-6 py-3 rounded-xl text-xs font-extrabold tracking-widest shadow-lg active:scale-95 transition-transform uppercase">
+                НАЧАТЬ СЕЙЧАС
+            </button>
+</section>
+<!-- Popular Programs Header -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold font-headline text-on-surface">Популярные программы</h3>
+<a class="text-primary text-sm font-medium hover:opacity-80 transition-opacity" href="#">См. все</a>
+</div>
+<!-- Workout List -->
+<div class="space-y-4">
+<!-- Card 1: Core Stability -->
+<div class="bg-surface-container rounded-3xl p-5 flex gap-5 group hover:bg-surface-bright transition-colors">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all" data-alt="athlete performing core stability plank exercise on dark mat in minimalist studio with moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxzPufUTxBmqVDxHP1mdE22xAaYI99w1QoowjV72cyvBFTlEI0H2G6LOhdQRlWaFfY-fjwua0HrRsYTInSNpcGkNtJc9lKS-mhym1IDzZZ3EPqRYC6p-J6J4TXLnmGzMW4WhL_QZ1zJpjX1AMTn3e_w1ULtFjmH5UI3wAUknOyKoeCwrQa4CiqIYiJlGX1ErOO9H7asYY9lcBVd2Uybur6AleaEYtCM1pQNb_IksjdYVE5nNYiHlzjR6tnnnVq3oNoWj5i-FyghDw"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div class="flex items-center justify-between">
+<span class="text-[10px] font-bold tracking-widest text-primary bg-primary/10 px-2 py-1 rounded-full uppercase">STABILITY</span>
+<div class="flex items-center gap-1 text-on-surface-variant text-[10px] font-medium">
+<span class="material-symbols-outlined text-xs">schedule</span>
+                                15m
+                            </div>
+</div>
+<div>
+<h4 class="text-lg font-bold font-headline text-on-surface mb-1">Core Stability</h4>
+<p class="text-xs text-on-surface-variant line-clamp-1">Укрепление глубоких мышц кора для баланса</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<div class="w-1.5 h-1.5 rounded-full aqua-gradient"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-surface-variant"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-surface-variant"></div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-bold uppercase tracking-tighter">LOW INTENSITY</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Mindful Planke -->
+<div class="bg-surface-container rounded-3xl p-5 flex gap-5 group hover:bg-surface-bright transition-colors">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all" data-alt="man in focused yoga pose against dark background with dramatic rim lighting and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP1chDNJIOMRluS31Qstpgw1GJc2-NvS2f_BGlWSYHU5fg6Lhrts2F50a4Lokhu5rylFTLAXzM8ux9riWNVEk5M9VZ13GkQUXzWSoWQazB7SFHZf43XIoLeg7C4K5C7lhMxqcOmZUr43Ip7_UO9A3eWZ0XPw7P4drWXmcT4YYgZ0B2bv8s1RGg9CjPIYznNEmiIKyA2k3OcV_WonkMkNB2GmeeIAd8hDn1HL9b2HOF_Vby6msbfDJdHHiYmcTbXoigmYQGvil39Dc"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div class="flex items-center justify-between">
+<span class="text-[10px] font-bold tracking-widest text-primary bg-primary/10 px-2 py-1 rounded-full uppercase">STRENGTH</span>
+<div class="flex items-center gap-1 text-on-surface-variant text-[10px] font-medium">
+<span class="material-symbols-outlined text-xs">schedule</span>
+                                10m
+                            </div>
+</div>
+<div>
+<h4 class="text-lg font-bold font-headline text-on-surface mb-1">Mindful Planke</h4>
+<p class="text-xs text-on-surface-variant line-clamp-1">Осознанная статика и контроль дыхания</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<div class="w-1.5 h-1.5 rounded-full aqua-gradient"></div>
+<div class="w-1.5 h-1.5 rounded-full aqua-gradient"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-surface-variant"></div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-bold uppercase tracking-tighter">MID INTENSITY</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Breath of Fire -->
+<div class="bg-surface-container rounded-3xl p-5 flex gap-5 group hover:bg-surface-bright transition-colors">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all" data-alt="misty morning sunrise over calm lake with silhouetted trees representing zen and energy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5UOR6RdFSUx_bsJV-ezi8jGoUFS3E5Y58iWw_n4BZLh79Ly0_HFyDjXZHogCYh8wT2WhIEt9ffF8mQxcCFAB1aHs2RKmO2BiTw25Ydh8-CQw3hwpgk2h8H3Bqc_Xp2W45dNJ3K8tZkzZotGFTa8ngmn2WPBFbFUMjV9T3NpDimywtqt7DPx7kakvDR8HlFywA65-K89nebwMPzFWy6f9Ylu2-IIRGBWzcYq5q-BAjiF__tYfpGpnEX3eM3Cl-Ma4tsKeTz7UKOuw"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div class="flex items-center justify-between">
+<span class="text-[10px] font-bold tracking-widest text-primary bg-primary/10 px-2 py-1 rounded-full uppercase">ENERGY</span>
+<div class="flex items-center gap-1 text-on-surface-variant text-[10px] font-medium">
+<span class="material-symbols-outlined text-xs">schedule</span>
+                                20m
+                            </div>
+</div>
+<div>
+<h4 class="text-lg font-bold font-headline text-on-surface mb-1">Breath of Fire</h4>
+<p class="text-xs text-on-surface-variant line-clamp-1">Интенсивная дыхательная практика для пробуждения</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex gap-0.5">
+<div class="w-1.5 h-1.5 rounded-full aqua-gradient"></div>
+<div class="w-1.5 h-1.5 rounded-full aqua-gradient"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-surface-variant"></div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-bold uppercase tracking-tighter">MID INTENSITY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#131313]/60 backdrop-blur-xl z-50 rounded-t-3xl">
+<!-- Workouts Tab (Active) -->
+<a class="flex flex-col items-center justify-center text-[#E2E2E2]/50 p-2 hover:text-[#4FD1C5] transition-all scale-105" href="#">
+<span class="material-symbols-outlined mb-1">self_improvement</span>
+<span class="font-inter text-xs font-medium">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#4FD1C5] text-[#003733] rounded-2xl p-2 w-16 h-12 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+<span class="font-inter text-[10px] font-bold">Workouts</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E2]/50 p-2 hover:text-[#4FD1C5] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">bar_chart</span>
+<span class="font-inter text-xs font-medium">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E2]/50 p-2 hover:text-[#4FD1C5] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">spa</span>
+<span class="font-inter text-xs font-medium">Sanctuary</span>
+</a>
+</nav>
+</body></html>

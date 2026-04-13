@@ -1,0 +1,22 @@
+# Android/Gradle
+.gradle/
+build/
+*/build/
+
+# Local SDK and machine-specific files
+local.properties
+.idea/
+*.iml
+.agents/
+
+# Firebase / secrets
+app/google-services.json
+
+# Generated artifacts
+*.apk
+*.aab
+captures/
+
+# OS files
+.DS_Store
+Thumbs.db

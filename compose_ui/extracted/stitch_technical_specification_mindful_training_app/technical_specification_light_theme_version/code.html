@@ -1,0 +1,85 @@
+<div style="background-color: #FFFFFF; color: #1A1A1A; font-family: 'Inter', sans-serif; padding: 40px; line-height: 1.6; max-width: 800px; margin: auto;">
+  <h1 style="color: #111; border-bottom: 2px solid #4FD1C5; padding-bottom: 10px;">Техническое задание (ТЗ): Приложение для осознанных тренировок, статики и дыхания</h1>
+  
+  <h2 style="color: #333; margin-top: 30px;">1. Концепция продукта</h2>
+  <p>Мобильное приложение-ассистент для спортзала и домашних тренировок, объединяющее функции умного интервального таймера, пранаямы, метронома и аудиального контроля техники.</p>
+  <p><strong>Главная ценность:</strong> Возможность тренироваться «вслепую» благодаря глубокой кастомизации звука, тактильной отдаче на смарт-часах и AI-генерации программ.</p>
+
+  <h2 style="color: #333; margin-top: 30px;">2. UI/UX Архитектура и Визуальный стиль</h2>
+  <p><strong>Концепция интерфейса:</strong> Одноэкранная панель (Dashboard)</p>
+  <p>Пользователь управляет всеми настройками на одном экране с помощью сворачиваемых блоков (аккордеонов).</p>
+
+  <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+    <thead>
+      <tr style="background-color: #F7F7F7;">
+        <th style="border: 1px solid #DDD; padding: 12px; text-align: left;">Блок настроек</th>
+        <th style="border: 1px solid #DDD; padding: 12px; text-align: left;">Содержимое и поведение</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid #DDD; padding: 12px;"><strong>База (Тайминги)</strong></td>
+        <td style="border: 1px solid #DDD; padding: 12px;">Развернут по умолчанию. Общее время, интервалы работы/отдыха.</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #DDD; padding: 12px;"><strong>Дыхание</strong></td>
+        <td style="border: 1px solid #DDD; padding: 12px;">Сворачиваемый. Настройка 4 фаз (вдох, задержка, выдох, задержка).</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #DDD; padding: 12px;"><strong>Аудио и Метроном</strong></td>
+        <td style="border: 1px solid #DDD; padding: 12px;">Сворачиваемый. Выбор сэмплов, темп (BPM), генерация звука.</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #DDD; padding: 12px;"><strong>Психологический таймер</strong></td>
+        <td style="border: 1px solid #DDD; padding: 12px;">Сворачиваемый. Слайдер распределения звука (фазы затихания).</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #DDD; padding: 12px;"><strong>Контроль техники</strong></td>
+        <td style="border: 1px solid #DDD; padding: 12px;">Сворачиваемый. Текстовые/голосовые напоминания по времени.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 style="color: #444; margin-top: 25px;">Цветовая палитра:</h3>
+  <ul style="list-style-type: none; padding-left: 0;">
+    <li><span style="display: inline-block; width: 15px; height: 15px; background-color: #FFFFFF; border: 1px solid #DDD; margin-right: 10px;"></span><strong>Светлая тема:</strong> Чистый белый/светло-серый фон.</li>
+    <li><span style="display: inline-block; width: 15px; height: 15px; background-color: #121212; margin-right: 10px;"></span><strong>Темная тема:</strong> Глубокий черный (Solid Black / Dark Slate).</li>
+    <li><span style="display: inline-block; width: 15px; height: 15px; background-color: #4FD1C5; margin-right: 10px;"></span><strong>Акценты:</strong> Мягкие зелено-голубые градиенты (Aqua / Mint / Ocean).</li>
+  </ul>
+
+  <h2 style="color: #333; margin-top: 30px;">3. Базовый функционал (Ядро)</h2>
+  <ul>
+    <li><strong>Таймер статики:</strong> Прямой/обратный отсчет, звуковые отбивки.</li>
+    <li><strong>Контроль дыхания:</strong> Параллельная работа с таймером.</li>
+    <li><strong>Метроном:</strong> Настройка BPM, визуальный пульс.</li>
+    <li><strong>Контроль техники:</strong> Напоминания на конкретных секундах.</li>
+  </ul>
+
+  <h2 style="color: #333; margin-top: 30px;">4. Психологический таймер (Динамическое аудио)</h2>
+  <ol>
+    <li><strong>Вход в ритм (~30%):</strong> Стандартная громкость.</li>
+    <li><strong>Снижение контроля (~40%):</strong> Звук плавно приглушается.</li>
+    <li><strong>Зона выносливости (~30%+):</strong> Полная тишина.</li>
+  </ol>
+
+  <h2 style="color: #333; margin-top: 30px;">5. Продвинутая аудио-система и AI-генератор звука</h2>
+  <ul>
+    <li><strong>Библиотека:</strong> Загрузка .mp3, .wav.</li>
+    <li><strong>AI-Генерация:</strong> Создание звуков по текстовому запросу.</li>
+    <li><strong>TTS:</strong> Голосовые подсказки по технике.</li>
+  </ul>
+
+  <h2 style="color: #333; margin-top: 30px;">6. Модуль AI-интеграции</h2>
+  <ul>
+    <li><strong>Ввод:</strong> Текст, ссылки или аудио.</li>
+    <li><strong>Анализ:</strong> Извлечение таймингов и фаз.</li>
+    <li><strong>Премодерация:</strong> Проверка данных на Dashboard.</li>
+  </ul>
+
+  <h2 style="color: #333; margin-top: 30px;">7. Носимые устройства</h2>
+  <ul>
+    <li><strong>Haptics:</strong> Вибрация под дыхание.</li>
+    <li><strong>Биометрия:</strong> Остановка при высоком ЧСС.</li>
+    <li><strong>Интерфейс:</strong> Минималистичный UI на часах.</li>
+  </ul>
+</div>

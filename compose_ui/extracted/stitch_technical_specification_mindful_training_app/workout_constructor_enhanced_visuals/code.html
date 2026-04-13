@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Workout Constructor (AI &amp; Intervals)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#dcd9d8",
+                    "secondary-fixed-dim": "#77d6d3",
+                    "surface-variant": "#353535",
+                    "surface-bright": "#393939",
+                    "on-primary-fixed": "#00201d",
+                    "on-background": "#e2e2e2",
+                    "on-primary-fixed-variant": "#00504a",
+                    "on-error": "#690005",
+                    "surface-container-low": "#1b1b1b",
+                    "primary-fixed": "#79f7ea",
+                    "on-secondary-container": "#c6fffd",
+                    "on-primary-container": "#005750",
+                    "surface": "#131313",
+                    "on-secondary": "#003736",
+                    "on-secondary-fixed-variant": "#00504e",
+                    "error-container": "#93000a",
+                    "on-surface": "#e2e2e2",
+                    "on-primary": "#003733",
+                    "secondary-container": "#007d7b",
+                    "surface-tint": "#5adace",
+                    "on-tertiary-fixed-variant": "#474646",
+                    "tertiary-container": "#c0bdbd",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-tertiary-container": "#4d4c4c",
+                    "on-secondary-fixed": "#00201f",
+                    "background": "#131313",
+                    "secondary-fixed": "#94f2f0",
+                    "secondary": "#77d6d3",
+                    "on-surface-variant": "#bbc9c7",
+                    "inverse-on-surface": "#303030",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "surface-container": "#1f1f1f",
+                    "primary-container": "#4fd1c5",
+                    "surface-container-high": "#2a2a2a",
+                    "primary-fixed-dim": "#5adace",
+                    "on-error-container": "#ffdad6",
+                    "surface-dim": "#131313",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "surface-container-highest": "#353535",
+                    "inverse-primary": "#006a63",
+                    "tertiary-fixed": "#e5e2e1",
+                    "on-tertiary": "#313030",
+                    "primary": "#6feee1",
+                    "inverse-surface": "#e2e2e2",
+                    "outline": "#869491",
+                    "outline-variant": "#3c4947",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-primary-gradient {
+            background: linear-gradient(135deg, #4FD1C5 0%, #319795 100%);
+        }
+        .glass-panel {
+            background: rgba(19, 19, 19, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #131313;
+            color: #e2e2e2;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- Top App Bar -->
+<header class="bg-zinc-950/80 dark:bg-[#131313]/60 backdrop-blur-xl docked full-width top-0 sticky z-50 flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#4FD1C5] active:scale-95 transition-transform duration-300">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-manrope text-xl font-bold tracking-tight text-[#4FD1C5]">Mindful Training</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="hover:bg-zinc-800/50 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined text-zinc-400" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<main class="flex-grow px-6 pt-8 pb-32 max-w-lg mx-auto w-full space-y-8">
+<!-- Header Section -->
+<section class="space-y-2">
+<h2 class="text-[2rem] font-extrabold tracking-tight leading-tight">Workout Constructor</h2>
+<p class="text-zinc-500 font-medium">Build your routine with precision</p>
+</section>
+<!-- Custom Intervals Block -->
+<section class="space-y-4">
+<div class="bg-surface-container rounded-xl overflow-hidden">
+<button class="w-full flex items-center justify-between px-6 py-5 text-left active:bg-surface-bright transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="timer">timer</span>
+<h3 class="font-bold text-lg">Custom Intervals</h3>
+</div>
+<span class="material-symbols-outlined text-zinc-500" data-icon="expand_more">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-2 space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-bold text-primary tracking-widest uppercase">WORK (SEC)</label>
+<div class="bg-surface-container-low rounded-lg p-4 flex items-center justify-center border border-outline-variant/15 flex items-center justify-center"><span class="material-symbols-outlined text-primary text-xl mr-3 opacity-80">progress_activity</span><span class="text-2xl font-headline font-bold">45</span></div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-zinc-500 tracking-widest uppercase">REST (SEC)</label>
+<div class="bg-surface-container-low rounded-lg p-4 flex items-center justify-center border border-outline-variant/15 flex items-center justify-center"><span class="material-symbols-outlined text-zinc-400 text-xl mr-3 opacity-60">air</span><span class="text-2xl font-headline font-bold text-zinc-400">15</span></div>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<label class="text-sm font-medium text-on-surface-variant">Round Count</label>
+<span class="text-primary font-bold"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">layers</span><span>8 Rounds</span></div></span>
+</div>
+<input class="w-full h-1.5 bg-surface-variant rounded-lg appearance-none cursor-pointer accent-primary" max="20" min="1" type="range" value="8"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Program Selection Block -->
+<section class="space-y-4">
+<div class="bg-surface-container rounded-xl overflow-hidden">
+<button class="w-full flex items-center justify-between px-6 py-5 text-left active:bg-surface-bright transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="font-bold text-lg">Program Selection</h3>
+</div>
+<span class="material-symbols-outlined text-zinc-500" data-icon="expand_more">expand_more</span>
+</button>
+<div class="px-6 pb-6 pt-2 space-y-6">
+<div class="grid grid-cols-1 gap-3">
+<!-- AI Option Card -->
+<div class="group relative bg-surface-container-high rounded-xl p-5 border border-primary/20 flex flex-col gap-3 transition-all hover:border-primary/40">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<h4 class="font-bold">Generate with AI</h4>
+<p class="text-sm text-zinc-400 leading-relaxed">Personalized HIIT based on your recent recovery metrics.</p>
+</div>
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-lg bg-primary-gradient text-on-primary font-bold text-sm tracking-wide active:scale-[0.98] transition-transform">
+                                GENERATE
+                            </button>
+</div>
+<!-- Manual Selection -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/15 flex items-center justify-between group active:bg-surface-bright transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-zinc-800 p-2 rounded-lg text-zinc-400 group-hover:text-tertiary transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold">Load Predefined</span>
+<span class="text-xs text-zinc-500 italic">Select from your library</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-zinc-600" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Dynamic Visualization Card -->
+<section class="relative h-48 rounded-2xl overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Close-up of a high-tech digital fitness tracker on a wrist in a dimly lit gym, focusing on glowing aqua interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiBPnHCPwBPYoAssVQxzp8KFZz0ZmgKASxLGpDI4F_pAgAMzolnfgtB4SYpyIpTZJqkDBwJtZ5MEe4_w5H6Ga6_lvBmTwY08G6edOhcCSK9nLYnVBaMckwT8GhfLhzR5C_XocOk6a2JuIdge82QLdflmYX0J4Z1KqV1O-G7iu0uIy7PtISDXwW_6bb3O2ZtYMGwtYwEdJ6_sN00EVtLmaYstrL_ZW612JWJbYEZX2iO_hxJngwx7xbRe096a6KB-YHQp2kAPrZIu0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-4 left-6 right-6 flex justify-between items-end">
+<div class="space-y-1">
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary uppercase">Estimated Intensity</span>
+<h4 class="text-2xl font-headline font-bold">Vigorous Flow</h4>
+</div>
+<div class="text-right">
+<span class="text-sm font-medium text-zinc-300">24m Total</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Action Floating Button (Contextual) -->
+<div class="fixed bottom-28 left-0 right-0 px-6 flex justify-center pointer-events-none">
+<button class="pointer-events-auto bg-primary-gradient text-on-primary w-full max-w-sm py-5 rounded-2xl shadow-[0_12px_48px_-12px_rgba(79,209,197,0.5)] font-bold text-lg tracking-tight active:scale-95 transition-all duration-300">
+            START SESSION
+        </button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-zinc-900/80 dark:bg-[#1F1F1F]/60 backdrop-blur-2xl fixed bottom-0 w-full rounded-t-[24px] z-50 shadow-[0_-10px_40px_-15px_rgba(79,209,197,0.08)] flex justify-around items-center px-4 pb-8 pt-4 w-full">
+<a class="flex flex-col items-center justify-center text-zinc-500 px-6 py-2 hover:bg-white/5 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#4FD1C5]/10 text-[#4FD1C5] rounded-[16px] px-6 py-2 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-6 py-2 hover:bg-white/5 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#6feee1",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1b1b1b",
+                        "on-secondary-fixed": "#00201f",
+                        "on-primary-container": "#005750",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-surface": "#e2e2e2",
+                        "surface-variant": "#353535",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed": "#94f2f0",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-container": "#1f1f1f",
+                        "secondary": "#77d6d3",
+                        "on-primary": "#003733",
+                        "secondary-container": "#007d7b",
+                        "tertiary": "#dcd9d8",
+                        "secondary-fixed-dim": "#77d6d3",
+                        "on-primary-fixed-variant": "#00504a",
+                        "outline": "#869491",
+                        "background": "#131313",
+                        "on-secondary-container": "#c6fffd",
+                        "surface-bright": "#393939",
+                        "on-tertiary": "#313030",
+                        "on-surface-variant": "#bbc9c7",
+                        "primary-container": "#4fd1c5",
+                        "on-secondary-fixed-variant": "#00504e",
+                        "surface": "#131313",
+                        "on-error": "#690005",
+                        "surface-tint": "#5adace",
+                        "inverse-on-surface": "#303030",
+                        "on-primary-fixed": "#00201d",
+                        "primary-fixed": "#79f7ea",
+                        "on-tertiary-container": "#4d4c4c",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-secondary": "#003736",
+                        "tertiary-container": "#c0bdbd",
+                        "primary-fixed-dim": "#5adace",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e2e2e2",
+                        "inverse-primary": "#006a63",
+                        "surface-container-highest": "#353535",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-dim": "#131313",
+                        "outline-variant": "#3c4947"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(19, 19, 19, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #4FD1C5 0%, #319795 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#131313] dark:bg-[#131313] flex items-center justify-between px-5 h-16 w-full docked full-width top-0 z-40 tonal-shift bg-[#1F1F1F]">
+<div class="flex items-center gap-4">
+<button class="text-[#4FD1C5] hover:bg-[#393939] transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-manrope tracking-tight font-bold text-on-surface text-xl">Workout Session</h1>
+</div>
+<button class="text-[#E2E2E2] hover:bg-[#393939] transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<main class="px-5 pt-6 space-y-8 max-w-md mx-auto">
+<!-- Hero Section / Context -->
+<section class="space-y-2">
+<div class="flex items-center gap-2">
+<span class="text-primary font-label text-xs font-bold tracking-widest uppercase px-3 py-1 bg-primary/10 rounded-full">Intensity: Medium</span>
+<span class="text-on-surface-variant font-label text-xs tracking-widest uppercase">12 Exercises</span>
+</div>
+<h2 class="font-headline text-3xl font-extrabold tracking-tight text-on-surface leading-tight">Core Stability</h2>
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-[90%]">Focus on deep abdominal engagement and isometric control to build a resilient foundation.</p>
+</section>
+<!-- Exercise List -->
+<div class="space-y-5">
+<!-- Exercise Card 1 -->
+<div class="group relative bg-surface-container rounded-3xl overflow-hidden p-1 active:scale-[0.98] transition-transform duration-200 cursor-pointer">
+<div class="flex gap-4 p-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500" data-alt="Close-up of athlete performing a forearm plank on a dark gym mat with soft moody lighting and aqua accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6MEm7gYdX9ic0Za_rJrmJWmWfkfCjKXaVRLUR13tKrimbZmHeXWLoAWd7yCFv2E_QKvFoS8DiI4x2I_QQILnVqh1IQvxcqNcU4M-1G0zr76jz8nwxRiMTL9T6ngrlfZH6LKaa6ZgUEnMGw1BfUyBeZMu0JS7j7SrwkcsyBfiBDwh9_oWcktz1g_iCpHHgRSLQdlHjnBe88ZscGdIoeL9BgxTA2Y3dyObInyHmRIkzTBmpaVV8KeyYlw9WVB-KEyrA58Xs0wFSBdo"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Forearm Plank</h3>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">CORE</span>
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">STABILITY</span>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant gap-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-xs font-medium">60s</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">bolt</span>
+<span class="text-xs font-medium">Static</span>
+</div>
+</div>
+</div>
+<div class="flex items-center pr-2">
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Exercise Card 2 -->
+<div class="group relative bg-surface-container rounded-3xl overflow-hidden p-1 active:scale-[0.98] transition-transform duration-200 cursor-pointer">
+<div class="flex gap-4 p-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500" data-alt="Person performing bird-dog exercise in a minimalist studio with soft natural light and clean dark floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPL5TTeCbRSJRX9HDI6DU9yV2jK9e7c0vLkoP87LHSkZY1XfQitqjUoeZ7lgu5pNFxxlmH-XHg8BxrnmM6w7IciYqC4wY83ormXh9_qRdicWn2G7fbYWSJMxFDrerbq9ZSewwclHHHmpU0w14KH_Mw7Vf9lm6CXz2Mw7siLGMTSdHg8NO0RO76dXoEA_9hNHmpVN3jeEmNHw7XtmULpQkDDarxayahfT5eG91mkYaE5mkPvDR3URRqBF9pjq-STow7F7DajCJcPCg"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Bird-Dog Reach</h3>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">BALANCE</span>
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">POSTURE</span>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant gap-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">refresh</span>
+<span class="text-xs font-medium">12 Reps</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">fitness_center</span>
+<span class="text-xs font-medium">Bodyweight</span>
+</div>
+</div>
+</div>
+<div class="flex items-center pr-2">
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Exercise Card 3 -->
+<div class="group relative bg-surface-container rounded-3xl overflow-hidden p-1 active:scale-[0.98] transition-transform duration-200 cursor-pointer">
+<div class="flex gap-4 p-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500" data-alt="Woman performing a side plank on a yoga mat with dramatic backlighting and focused athletic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR5c1cWm_tAC9X0Gade7NeeFSbpTUIDD3r4XGJIqX9QXgB4gdjEp8wxGSkOpxm1NXCROtTMvD7uZGHzhFRecVRmdXoZ_g1iy_70F0KKNpmkbSUukfnVAPVtseyJcz7poGkV2XRK2mB2IWPyltrWyV2TYwJ88Hrwc5IZi7s7Hl8vRUHL0YVlTE8EdJTyBKCg3OWA1OD5NZn-uKrx8dq2RwiLybOXjlcJ9i8B1G40Q6vDA_BWjarzdSyoaGQHUR2X2ogLRAj-LB_IjQ"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Side Plank Pulse</h3>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">OBLIQUES</span>
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">STABILITY</span>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant gap-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-xs font-medium">45s Each</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span class="text-xs font-medium">Dynamic</span>
+</div>
+</div>
+</div>
+<div class="flex items-center pr-2">
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Exercise Card 4 -->
+<div class="group relative bg-surface-container rounded-3xl overflow-hidden p-1 active:scale-[0.98] transition-transform duration-200 cursor-pointer">
+<div class="flex gap-4 p-4">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<div class="w-full h-full primary-gradient opacity-20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">image</span>
+</div>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Dead Bug</h3>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">CORE</span>
+<span class="bg-surface-container-lowest text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-outline-variant/15">LOWER BACK</span>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant gap-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">refresh</span>
+<span class="text-xs font-medium">15 Reps</span>
+</div>
+</div>
+</div>
+<div class="flex items-center pr-2">
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB -->
+<div class="fixed bottom-24 right-6 z-[60]">
+<button class="primary-gradient w-16 h-16 rounded-2xl flex items-center justify-center text-[#003733] shadow-[0_8px_32px_rgba(79,209,197,0.3)] active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-3xl font-bold">add</span>
+</button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-8 pt-4 bg-[#131313]/60 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-4px_40px_rgba(79,209,197,0.08)]">
+<div class="flex flex-col items-center justify-center text-[#E2E2E2] p-3 hover:bg-[#393939] rounded-2xl transition-colors">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#4FD1C5] text-[#003733] rounded-2xl p-3 scale-102 transition-all duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#E2E2E2] p-3 hover:bg-[#393939] rounded-2xl transition-colors">
+<span class="material-symbols-outlined">person</span>
+</div>
+</nav>
+</body></html>

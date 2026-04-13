@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quick Start - Mindful Training</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#ba1a1a",
+              "secondary": "#4a6361",
+              "on-surface-variant": "#3f4948",
+              "on-primary-fixed": "#00201d",
+              "on-tertiary-container": "#4d4c4c",
+              "primary-fixed": "#79f7ea",
+              "on-secondary-fixed": "#00201f",
+              "background": "#ffffff",
+              "tertiary-fixed-dim": "#c8c6c5",
+              "tertiary-container": "#f0f0f0",
+              "outline-variant": "#bfc9c8",
+              "secondary-fixed-dim": "#b1ccca",
+              "on-secondary": "#ffffff",
+              "secondary-fixed": "#94f2f0",
+              "surface-container-highest": "#e1e3e2",
+              "on-primary-fixed-variant": "#00504a",
+              "on-secondary-container": "#051f1e",
+              "inverse-on-surface": "#eff1f0",
+              "primary": "#006a63",
+              "inverse-primary": "#5adace",
+              "surface-container": "#f8f9f9",
+              "on-tertiary-fixed-variant": "#474646",
+              "outline": "#6f7978",
+              "on-secondary-fixed-variant": "#324b49",
+              "error-container": "#ffdad6",
+              "surface-bright": "#f8f9f9",
+              "secondary-container": "#cce8e6",
+              "on-error-container": "#410002",
+              "surface-container-low": "#f2f4f3",
+              "surface-dim": "#dadbd0",
+              "primary-fixed-dim": "#5adace",
+              "inverse-surface": "#2e3130",
+              "on-tertiary-fixed": "#1c1b1b",
+              "surface-variant": "#dae5e3",
+              "on-primary-container": "#00201d",
+              "surface-tint": "#006a63",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#ebeeed",
+              "surface-container-lowest": "#ffffff",
+              "surface": "#f8f9f9",
+              "on-surface": "#191c1b",
+              "on-background": "#191c1b",
+              "tertiary": "#5d5e5e",
+              "tertiary-fixed": "#e5e2e1",
+              "primary-container": "#79f7ea",
+              "on-error": "#ffffff",
+              "accent-mint": "#4FD1C5"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bg-primary-gradient {
+        background: linear-gradient(135deg, #4FD1C5 0%, #319795 100%);
+      }
+      body {
+        background-color: #ffffff;
+        color: #191c1b;
+        font-family: 'Inter', sans-serif;
+      }
+      .glass {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(20px);
+      }
+      input[type=range] {
+        -webkit-appearance: none;
+        background: transparent;
+      }
+      input[type=range]::-webkit-slider-runnable-track {
+        background: #e1e3e2;
+        height: 6px;
+        border-radius: 999px;
+      }
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        height: 20px;
+        width: 20px;
+        border-radius: 6px;
+        background: #4FD1C5;
+        cursor: pointer;
+        margin-top: -7px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+</head>
+<body class="min-h-screen pb-40">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-6 py-4 w-full sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-outline-variant/30">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant/40">
+<img alt="User profile photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKPK8ycOoZ1tF0iqiw6zjeP3eXuHyGd8LIGlGyRqqPEsuAQVggRA1quTaF0SHmIpRynbvtYG1obbn7TZzma10rbE5tE_1oe9XF4yVK9oGABbomIuRAJlUEIpk7TIuM05F5wUanQGeYorGhLY9OszIATiNCoEcmf08dSB5ksrqshSVlvOSsVCkTsI1lYUwAaw7nVTp18E5YeKF1FmljbNBw6T-WfNoPab75xakNUY36T_4mfFHJX7NoFpPWtUKCxGJhiNkrhWZJ4Lk"/>
+</div>
+<span class="font-headline font-bold tracking-tight text-[#191c1b] text-lg">Quick Start</span>
+</div>
+<button class="p-2 rounded-full hover:bg-surface-container transition-colors text-accent-mint active:scale-95">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header><div class="max-w-xl mx-auto px-6 mt-4">
+<div class="bg-surface-container-low p-1 rounded-xl flex items-center border border-outline-variant/20 shadow-sm">
+<button class="flex-1 py-2.5 px-4 rounded-lg text-[10px] uppercase font-bold tracking-widest text-on-surface-variant hover:bg-white/50 transition-all">
+      Готовая тренировка
+    </button>
+<button class="flex-1 py-2.5 px-4 rounded-lg bg-primary-gradient text-white text-[10px] uppercase font-bold tracking-widest shadow-md active:scale-95 transition-all">
+      Свободное упражнение
+    </button>
+</div>
+</div>
+<main class="max-w-xl mx-auto px-6 mt-4 space-y-6">
+<!-- Central Duration Display -->
+<section class="flex flex-col items-center justify-center py-8">
+<span class="text-accent-mint font-headline font-extrabold text-[5.5rem] leading-none tracking-tighter">02:00</span>
+<span class="text-on-surface-variant font-label text-[10px] uppercase tracking-[0.3em] mt-3 font-semibold">Total Session Duration</span>
+</section>
+<!-- Timings - Open by Default -->
+<section class="bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/30">
+<div class="px-6 py-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-mint">schedule</span>
+<h2 class="font-headline font-bold text-base text-on-surface">Timings</h2>
+</div>
+<span class="material-symbols-outlined text-accent-mint">expand_more</span>
+</div>
+<div class="px-6 pb-6 space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white p-4 rounded-xl flex flex-col gap-3 border border-outline-variant/20 shadow-sm">
+<span class="text-on-surface-variant text-[10px] uppercase font-bold tracking-widest">Work Phase</span>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-headline font-bold text-accent-mint">45<span class="text-xs ml-0.5 opacity-60 text-on-surface">s</span></span>
+<div class="flex gap-2">
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-accent-mint active:bg-accent-mint active:text-white transition-colors border border-outline-variant/20"><span class="material-symbols-outlined text-base">remove</span></button>
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-accent-mint active:bg-accent-mint active:text-white transition-colors border border-outline-variant/20"><span class="material-symbols-outlined text-base">add</span></button>
+</div>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl flex flex-col gap-3 border border-outline-variant/20 shadow-sm">
+<span class="text-on-surface-variant text-[10px] uppercase font-bold tracking-widest">Rest Phase</span>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-headline font-bold text-accent-mint">15<span class="text-xs ml-0.5 opacity-60 text-on-surface">s</span></span>
+<div class="flex gap-2">
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-accent-mint active:bg-accent-mint active:text-white transition-colors border border-outline-variant/20"><span class="material-symbols-outlined text-base">remove</span></button>
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-accent-mint active:bg-accent-mint active:text-white transition-colors border border-outline-variant/20"><span class="material-symbols-outlined text-base">add</span></button>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">
+<span>Cycle Intensity</span>
+<span class="text-accent-mint">75%</span>
+</div>
+<input class="w-full" type="range" value="75"/>
+</div>
+</div>
+</section>
+<!-- Breathing - Collapsible -->
+<section class="bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/30">
+<div class="px-6 py-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-mint">air</span>
+<h2 class="font-headline font-bold text-base text-on-surface">Breathing</h2>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+<div class="px-6 pb-6 space-y-5">
+<div class="grid grid-cols-4 gap-2">
+<div class="flex flex-col items-center gap-2">
+<span class="text-[9px] uppercase tracking-widest text-on-surface-variant font-bold">In</span>
+<input class="w-full bg-white border border-outline-variant/20 rounded-xl text-center font-headline font-extrabold py-3 text-accent-mint focus:ring-2 focus:ring-accent-mint/40 text-lg shadow-sm" type="text" value="4"/>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[9px] uppercase tracking-widest text-on-surface-variant font-bold">Hold</span>
+<input class="w-full bg-white border border-outline-variant/20 rounded-xl text-center font-headline font-extrabold py-3 text-accent-mint focus:ring-2 focus:ring-accent-mint/40 text-lg shadow-sm" type="text" value="4"/>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[9px] uppercase tracking-widest text-on-surface-variant font-bold">Out</span>
+<input class="w-full bg-white border border-outline-variant/20 rounded-xl text-center font-headline font-extrabold py-3 text-accent-mint focus:ring-2 focus:ring-accent-mint/40 text-lg shadow-sm" type="text" value="4"/>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[9px] uppercase tracking-widest text-on-surface-variant font-bold">Hold</span>
+<input class="w-full bg-white border border-outline-variant/20 rounded-xl text-center font-headline font-extrabold py-3 text-accent-mint focus:ring-2 focus:ring-accent-mint/40 text-lg shadow-sm" type="text" value="4"/>
+</div>
+</div>
+<div class="flex items-center justify-between px-1">
+<span class="text-[10px] text-on-surface-variant font-bold italic opacity-70">Box Breathing (4-4-4-4)</span>
+<div class="flex gap-1">
+<div class="w-1.5 h-1.5 rounded-full bg-accent-mint/40"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-accent-mint animate-pulse"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-accent-mint/40"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Audio & Metronome -->
+<section class="bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/30">
+<div class="px-6 py-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-mint">timer</span>
+<h2 class="font-headline font-bold text-base text-on-surface">Audio &amp; Metronome</h2>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+<div class="px-6 pb-6 space-y-6">
+<div class="space-y-3">
+<span class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant">Sound Sample</span>
+<div class="relative">
+<select class="w-full bg-white border border-outline-variant/20 rounded-xl py-4 px-4 appearance-none focus:ring-2 focus:ring-accent-mint/40 text-sm font-semibold text-on-surface shadow-sm">
+<option>Tibetan Bowl</option>
+<option>Gong</option>
+<option>Natural Bamboo</option>
+<option>Digital Click</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-accent-mint">unfold_more</span>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant">Metronome Tempo</span>
+<span class="text-xl font-headline font-bold text-accent-mint">60 <span class="text-[10px] font-normal opacity-60 text-on-surface">BPM</span></span>
+</div>
+<input class="w-full h-1.5" max="180" min="40" type="range" value="60"/>
+</div>
+</div>
+</section>
+<!-- Psychological Timer -->
+<section class="bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/30">
+<div class="px-6 py-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-mint">psychology</span>
+<h2 class="font-headline font-bold text-base text-on-surface">Psychological Timer</h2>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+<div class="px-6 pb-6 space-y-6">
+<div class="space-y-3 pt-1">
+<div class="flex justify-between items-center">
+<span class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant">Fade-out intensity</span>
+<span class="text-sm font-headline font-bold text-accent-mint">40%</span>
+</div>
+<div class="h-10 bg-white rounded-xl overflow-hidden flex relative border border-outline-variant/30 shadow-sm">
+<div class="h-full bg-accent-mint/20 w-[40%] border-r border-accent-mint/40"></div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="text-[9px] text-on-surface-variant font-bold uppercase tracking-[0.2em]">Fade Gradient Active</span>
+</div>
+</div>
+<input class="w-full" type="range" value="40"/>
+</div>
+</div>
+</section>
+<!-- Technique Control -->
+<section class="bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/30">
+<div class="px-6 py-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-mint">task_alt</span>
+<h2 class="font-headline font-bold text-base text-on-surface">Technique Control</h2>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+<div class="px-6 pb-6 space-y-3 pt-1">
+<div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-outline-variant/20 shadow-sm">
+<span class="material-symbols-outlined text-accent-mint/40">tips_and_updates</span>
+<p class="text-xs text-on-surface-variant font-bold">"Check lower back posture at 40s"</p>
+</div>
+<div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-outline-variant/20 shadow-sm">
+<span class="material-symbols-outlined text-accent-mint/40">tips_and_updates</span>
+<p class="text-xs text-on-surface-variant font-bold">"Focus on jaw relaxation during Rest"</p>
+</div>
+<button class="w-full py-3 rounded-xl border border-dashed border-outline-variant/40 text-on-surface-variant text-[10px] uppercase font-bold tracking-widest hover:border-accent-mint/40 transition-colors bg-white">
+            + Add Control Cue
+          </button>
+</div>
+</section>
+</main>
+<!-- BOTTOM CTA BAR -->
+<div class="fixed bottom-0 left-0 w-full z-50 bg-white/90 backdrop-blur-2xl border-t border-outline-variant/20 px-6 pt-6 pb-10">
+<div class="max-w-xl mx-auto flex gap-4">
+<button class="flex-1 bg-primary-gradient text-white font-headline font-extrabold text-lg py-5 rounded-2xl shadow-[0_12px_32px_rgba(79,209,197,0.35)] flex items-center justify-center gap-3 active:scale-[0.97] transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+            START SESSION
+        </button>
+<button class="w-16 h-16 rounded-2xl bg-surface-container-high flex items-center justify-center text-accent-mint border border-outline-variant/20 active:scale-90 transition-all hover:bg-surface-container shadow-sm">
+<span class="material-symbols-outlined text-2xl" title="Save as Complex">bookmark_add</span>
+</button>
+</div>
+</div>
+<!-- Nav Spacer -->
+<div class="h-20"></div>
+</body></html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#131313",
+            "on-surface": "#e2e2e2",
+            "tertiary-fixed-dim": "#c8c6c5",
+            "on-secondary-fixed-variant": "#00504e",
+            "inverse-primary": "#006a63",
+            "inverse-on-surface": "#303030",
+            "on-secondary-container": "#c6fffd",
+            "on-error": "#690005",
+            "on-tertiary-container": "#4d4c4c",
+            "tertiary-fixed": "#e5e2e1",
+            "secondary-container": "#007d7b",
+            "on-background": "#e2e2e2",
+            "on-tertiary-fixed-variant": "#474646",
+            "outline-variant": "#3c4947",
+            "on-tertiary-fixed": "#1c1b1b",
+            "tertiary": "#dcd9d8",
+            "error-container": "#93000a",
+            "secondary": "#77d6d3",
+            "surface-container": "#1f1f1f",
+            "on-primary-fixed": "#00201d",
+            "tertiary-container": "#c0bdbd",
+            "surface-tint": "#5adace",
+            "on-tertiary": "#313030",
+            "background": "#131313",
+            "primary-fixed-dim": "#5adace",
+            "primary": "#6feee1",
+            "inverse-surface": "#e2e2e2",
+            "secondary-fixed-dim": "#77d6d3",
+            "on-surface-variant": "#bbc9c7",
+            "on-primary-fixed-variant": "#00504a",
+            "surface-variant": "#353535",
+            "surface-container-highest": "#353535",
+            "on-primary": "#003733",
+            "secondary-fixed": "#94f2f0",
+            "surface-container-lowest": "#0e0e0e",
+            "surface-container-high": "#2a2a2a",
+            "outline": "#869491",
+            "surface-bright": "#393939",
+            "surface-container-low": "#1b1b1b",
+            "primary-container": "#4fd1c5",
+            "on-secondary-fixed": "#00201f",
+            "surface": "#131313",
+            "on-primary-container": "#005750",
+            "on-secondary": "#003736",
+            "on-error-container": "#ffdad6",
+            "error": "#ffb4ab",
+            "primary-fixed": "#79f7ea"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .glass-effect {
+      background: rgba(19, 19, 19, 0.6);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .primary-gradient {
+      background: linear-gradient(135deg, #4FD1C5 0%, #319795 100%);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .fill-icon {
+      font-variation-settings: 'FILL' 1;
+    }
+    input[type=range] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      height: 6px;
+      background: #353535;
+      border-radius: 9999px;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 24px;
+      width: 24px;
+      border-radius: 8px;
+      background: #4FD1C5;
+      margin-top: -9px;
+      box-shadow: 0 0 10px rgba(79, 209, 197, 0.4);
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body min-h-screen pb-32">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 glass-effect flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="text-on-surface/60 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-headline font-bold tracking-tighter text-[#E2E2E2]">Mindful Precision</h1>
+</div>
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-on-surface/60 cursor-pointer hover:text-primary transition-colors">history</span>
+<span class="material-symbols-outlined text-on-surface/60 cursor-pointer hover:text-primary transition-colors">settings</span>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="max-w-3xl mx-auto px-6 pt-24 space-y-10">
+<!-- Header Section -->
+<header class="space-y-2">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight">Add Exercise</h2>
+<p class="text-on-surface-variant font-body">Define a new movement for your precision flow.</p>
+</header>
+<!-- Visual Anchor / Hero Card -->
+<section class="relative h-48 rounded-3xl overflow-hidden group">
+<img class="w-full h-full object-cover grayscale opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a person's hands performing a slow, controlled stretching movement in a dark, minimalist yoga studio with soft cool lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_w9GQ3q9_zPTfg6qXg0GDKwJD9SomGeDqIAUa4Kj_sqYQs48o1qfUNlGBWeUnzvsBySYqwZvJDlEvv_zM2syhUqP-hZ4CGLKarOxoFF9GcXG27YY_wPeL-OJYJvSFhNKizKqDyFtuKhxtP3EDpKPQ4pNlycgoqSvPeqsSYrPG-PQKww-LJYnnGh2vQTscTNtGSLywX7rhLpTOfEuumY2wJpFfnyuVQXAMcfxF612crSM6ewOWwi6ZQXiO5FjpkvyrYJYv7WYMxkU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="inline-block px-3 py-1 bg-primary/20 text-primary text-xs font-label font-bold rounded-full mb-2">NEW TEMPLATE</span>
+<h3 class="text-2xl font-headline font-bold">Unconscious Flow</h3>
+</div>
+</section>
+<!-- Exercise Type Selection -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h4 class="text-sm font-label font-bold tracking-widest text-primary uppercase">Select Modality</h4>
+<span class="text-xs text-on-surface/40">Choose one</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Static Selection -->
+<div class="surface-container p-6 rounded-3xl flex flex-col items-center gap-4 cursor-pointer hover:bg-surface-bright transition-colors border border-primary/20 bg-primary/5">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined fill-icon text-3xl">spa</span>
+</div>
+<span class="font-headline font-bold">Static</span>
+</div>
+<!-- Dynamic Selection -->
+<div class="bg-surface-container p-6 rounded-3xl flex flex-col items-center gap-4 cursor-pointer hover:bg-surface-bright transition-colors">
+<div class="w-12 h-12 rounded-2xl bg-surface-variant flex items-center justify-center text-on-surface/60">
+<span class="material-symbols-outlined text-3xl">fitness_center</span>
+</div>
+<span class="font-headline font-bold">Dynamic</span>
+</div>
+<!-- Breathing Selection -->
+<div class="bg-surface-container p-6 rounded-3xl flex flex-col items-center gap-4 cursor-pointer hover:bg-surface-bright transition-colors">
+<div class="w-12 h-12 rounded-2xl bg-surface-variant flex items-center justify-center text-on-surface/60">
+<span class="material-symbols-outlined text-3xl">air</span>
+</div>
+<span class="font-headline font-bold">Breathing</span>
+</div>
+</div>
+</section>
+<!-- Configuration Parameters -->
+<section class="space-y-8 pb-10">
+<h4 class="text-sm font-label font-bold tracking-widest text-primary uppercase">Parameters</h4>
+<!-- Duration Slider -->
+<div class="bg-surface-container p-8 rounded-3xl space-y-6">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">timer</span>
+<label class="font-headline font-bold text-lg">Duration</label>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-headline font-extrabold text-primary">45</span>
+<span class="text-sm font-label text-on-surface/40">sec</span>
+</div>
+</div>
+<input class="w-full cursor-pointer" max="180" min="5" type="range" value="45"/>
+<div class="flex justify-between text-xs font-label text-on-surface/40">
+<span>5s</span>
+<span>180s</span>
+</div>
+</div>
+<!-- Intensity Slider -->
+<div class="bg-surface-container p-8 rounded-3xl space-y-6">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">monitoring</span>
+<label class="font-headline font-bold text-lg">Intensity</label>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-headline font-extrabold text-primary">High</span>
+</div>
+</div>
+<input class="w-full cursor-pointer" max="3" min="1" type="range" value="3"/>
+<div class="flex justify-between text-xs font-label text-on-surface/40 uppercase tracking-tighter">
+<span>Low</span>
+<span>Moderate</span>
+<span>High</span>
+</div>
+</div>
+<!-- Repetitions Slider -->
+<div class="bg-surface-container p-8 rounded-3xl space-y-6">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">rebase_edit</span>
+<label class="font-headline font-bold text-lg">Repetitions</label>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-headline font-extrabold text-primary">12</span>
+<span class="text-sm font-label text-on-surface/40">reps</span>
+</div>
+</div>
+<input class="w-full cursor-pointer" max="50" min="1" type="range" value="12"/>
+<div class="flex justify-between text-xs font-label text-on-surface/40">
+<span>1</span>
+<span>50</span>
+</div>
+</div>
+</section>
+<!-- Additional Options (Toggles) -->
+<section class="space-y-4">
+<div class="bg-surface-container px-8 py-6 rounded-3xl flex justify-between items-center group cursor-pointer">
+<div class="flex flex-col">
+<span class="font-headline font-bold">Include Audio Guide</span>
+<span class="text-sm text-on-surface/40">Calm voice assistance</span>
+</div>
+<div class="w-12 h-6 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-4 h-4 bg-on-primary rounded-full"></div>
+</div>
+</div>
+<div class="bg-surface-container px-8 py-6 rounded-3xl flex justify-between items-center group cursor-pointer">
+<div class="flex flex-col">
+<span class="font-headline font-bold">Haptic Pulsing</span>
+<span class="text-sm text-on-surface/40">Vibration cues for transitions</span>
+</div>
+<div class="w-12 h-6 bg-surface-variant rounded-full relative">
+<div class="absolute left-1 top-1 w-4 h-4 bg-on-surface/40 rounded-full"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB and Navigation Shell -->
+<!-- Bottom FAB -->
+<button class="fixed bottom-28 right-8 w-16 h-16 primary-gradient rounded-2xl flex items-center justify-center shadow-[0_8px_32px_rgba(79,209,197,0.3)] z-50 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-on-primary text-3xl font-bold">add</span>
+</button>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full z-40 flex justify-around items-center px-4 pb-8 pt-4 glass-effect rounded-t-[32px] shadow-[0_-8px_40px_rgba(0,0,0,0.4)]">
+<div class="flex flex-col items-center justify-center text-on-surface/50 px-5 py-2 group cursor-pointer">
+<span class="material-symbols-outlined text-2xl group-hover:text-primary transition-colors">calendar_today</span>
+<span class="text-[10px] font-inter font-medium tracking-wide mt-1">Today</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface/50 px-5 py-2 group cursor-pointer">
+<span class="material-symbols-outlined text-2xl group-hover:text-primary transition-colors">exercise</span>
+<span class="text-[10px] font-inter font-medium tracking-wide mt-1">Train</span>
+</div>
+<!-- Active Tab -->
+<div class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-[20px] px-6 py-2.5 scale-105 shadow-lg">
+<span class="material-symbols-outlined text-2xl fill-icon">add_circle</span>
+<span class="text-[10px] font-inter font-bold tracking-wide mt-1">Log</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface/50 px-5 py-2 group cursor-pointer">
+<span class="material-symbols-outlined text-2xl group-hover:text-primary transition-colors">person</span>
+<span class="text-[10px] font-inter font-medium tracking-wide mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

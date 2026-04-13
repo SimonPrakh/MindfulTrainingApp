@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#1f1f1f",
+                        "error": "#ffb4ab",
+                        "primary-container": "#4fd1c5",
+                        "on-surface": "#e2e2e2",
+                        "tertiary": "#dcd9d8",
+                        "on-tertiary-container": "#4d4c4c",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-tint": "#5adace",
+                        "surface-bright": "#393939",
+                        "inverse-on-surface": "#303030",
+                        "on-primary": "#003733",
+                        "primary": "#6feee1",
+                        "secondary": "#77d6d3",
+                        "on-primary-fixed-variant": "#00504a",
+                        "on-surface-variant": "#bbc9c7",
+                        "secondary-fixed-dim": "#77d6d3",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-secondary-container": "#c6fffd",
+                        "on-tertiary": "#313030",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "background": "#131313",
+                        "on-secondary-fixed": "#00201f",
+                        "error-container": "#93000a",
+                        "surface-container-highest": "#353535",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-container": "#005750",
+                        "surface-dim": "#131313",
+                        "primary-fixed-dim": "#5adace",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary": "#003736",
+                        "inverse-primary": "#006a63",
+                        "tertiary-container": "#c0bdbd",
+                        "outline": "#869491",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e2e2e2",
+                        "secondary-container": "#007d7b",
+                        "surface-container-low": "#1b1b1b",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-primary-fixed": "#00201d",
+                        "on-error": "#690005",
+                        "surface": "#131313",
+                        "surface-variant": "#353535",
+                        "primary-fixed": "#79f7ea",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "secondary-fixed": "#94f2f0",
+                        "on-secondary-fixed-variant": "#00504e",
+                        "outline-variant": "#3c4947"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0e0e0e;
+            color: #e2e2e2;
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(19, 19, 19, 0.6);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 glass-header">
+<div class="flex justify-between items-center px-6 py-6 w-full max-w-5xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-bright hover:bg-surface-container-highest transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-primary-container">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<span class="text-primary-container text-xs font-bold tracking-widest uppercase">Workout</span>
+<h1 class="font-headline font-extrabold tracking-tight text-xl text-on-surface">Core Stability</h1>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-bright hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface">more_vert</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-24 px-6 max-w-3xl mx-auto">
+<!-- Header Section with Decorative Image -->
+<div class="mb-12 rounded-xl overflow-hidden relative h-48 bg-surface-container">
+<img class="w-full h-full object-cover opacity-40 grayscale" data-alt="Minimalist dark gym interior with soft morning light hitting a yoga mat on a polished floor, serene atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwA1FDJaP19fVpzFBzw_08k_vrZaxuA31FCm-Vn72Ia3GcMMQulYd3vDbtBhdg8bu2gFREXVu1X1ZPP1TLxG5Jw6m9J6jFW7MSG73Ra1_ikMaQeXlmNrqyTd0pJci-L-7JAI5aVuwZpVf8jR4KH60P_TD8EaX5TGVx1p1hI6g9EEG8U_Lgk_4tMbmWa-5MVLVKnDBrMNls-QpZ8LVwVqhGxtUr6byiNS_rrAIHEo95dQy3OKOwjus2LO1WHsMhBWhuyE1b2acpvNs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-8">
+<p class="text-on-surface-variant font-label text-sm mb-1">Focus &amp; Alignment</p>
+<h2 class="text-2xl font-headline font-bold text-primary">Mindful Precision</h2>
+</div>
+</div>
+<!-- Exercise List -->
+<div class="space-y-5">
+<!-- Static Plank -->
+<div class="group flex items-center gap-6 p-5 rounded-xl bg-surface-container hover:bg-surface-bright transition-all duration-300">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Athletic person holding a perfect plank position on a dark mat, moody low-key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG6ZcdR89yC2K8Kmwv8R8nVI6-Dw3SmDDbL17etfBqeadOdZ62RrznjaKEHuPWHd9eke2u1S3EqdA5dATDF4_DB67PuoaYsQrOEfwlXBROrW_bPWZ8pnhctaRKH3BgWOs-W62Oa0akpEtEtDZX9Gk-9phgRR8fzjhht1o5wOoVZkeriSIQPDmLBL9zlIOFmK3V3ioJGKbgJwoWLZLdcfUtOfsoiRK9Oo83oRxit48ZAk6snUtQJIIwyp3FYoCqN7zT9BWkaRixw14"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold text-on-surface">Static Plank</h3>
+<span class="text-xs font-bold text-primary-container px-3 py-1 rounded-full bg-primary-container/10">CORE</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Isometric Alignment</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">drag_handle</span>
+</div>
+</div>
+<!-- Dynamic Lunges -->
+<div class="group flex items-center gap-6 p-5 rounded-xl bg-surface-container hover:bg-surface-bright transition-all duration-300">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Close up of legs performing a deep lunge in a dark minimalist studio environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRyMZ2HAhoC8G-wTizeUKG6cLaChVrmVnvKg9IRXJEk_z9bi6087KrOLWmeAdagpNjTnuDzTtX6hv7ajiw4mpJW_6jLqCyF4pHIuYwMnXIVuA_CDJIX6P9AmWYUvszU-q6O70iSmJlsjj8fEYNO6uTDGuvTYPtbHk_YleKgtdhJiAuKcYugax0PCg7YuP9bgT2WpOyMKgfyBzjcGuR0G_hEs8p4RgHNm3otg_WgLyJCGPTrxvzIbM7snNj2i50FfpM217LgcAj9hY"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold text-on-surface">Dynamic Lunges</h3>
+<span class="text-xs font-bold text-primary-container px-3 py-1 rounded-full bg-primary-container/10">STABILITY</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Controlled Motion</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">drag_handle</span>
+</div>
+</div>
+<!-- Breathing Flow -->
+<div class="group flex items-center gap-6 p-5 rounded-xl bg-surface-container hover:bg-surface-bright transition-all duration-300 border-l-4 border-primary/20">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Cinematic shot of dust motes dancing in a single beam of light in a dark meditative space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnqqCHv1COnxwKXzGAUn_oEW1BHyXX4xxeSZjyyWTbIc2STucC3Y01PG1D-qd2fkDXtDT0ONowBBuLp1LwYnUmRZGVSqDC5UbAj2xd4ZoX6P6Pv_S0fdbse28dPogSFSyd2HLx1nqSwr_TolloDG4bkLuDMwKx25klT5z2QMNepgqTEO9Qq9kzjC4Y5Lb3n9byILczB_20fLXEldkFfIo5ll6ZhKrDC70E1k7ep5i7BnORJSr5g42s0r0yZ2ZcNXtx5t36gL686hI"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold text-on-surface">Breathing Flow</h3>
+<span class="text-xs font-bold text-secondary px-3 py-1 rounded-full bg-secondary/10">RECOVERY</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Mindful Breathwork</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">drag_handle</span>
+</div>
+</div>
+<!-- Glute Bridge -->
+<div class="group flex items-center gap-6 p-5 rounded-xl bg-surface-container hover:bg-surface-bright transition-all duration-300">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Person performing a glute bridge exercise, focused on form and muscular tension, dark aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8YJgphs8ERJ8yxZRlt-KYXHGABYywViuLRA-g9B3WN79d9AlEFho7NB2aCwRzRWWCa3YYIcQr7fpnW-LOOoyayR7nl5aF_AE2X7FZ_JGAKNFxcxt_ifpIkzP0T2-gpCY0HdnJgfsDTmHZe3XUN3XdDwFE_dr5L7BLCoMgx-K5njvFDO6ETWbIGeW8aklhUe0ghfnobK6b1rnaRrFF4NNJV44bImB7nuz3PHRI0FRFW0V-rICM3zdeNBWssPwxT7PGrbskyw1klyE"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold text-on-surface">Glute Bridge</h3>
+<span class="text-xs font-bold text-primary-container px-3 py-1 rounded-full bg-primary-container/10">CORE</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Posterior Chain Focus</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">drag_handle</span>
+</div>
+</div>
+<!-- Side Plank -->
+<div class="group flex items-center gap-6 p-5 rounded-xl bg-surface-container hover:bg-surface-bright transition-all duration-300">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Lateral view of an athlete holding a side plank on one arm, stark highlights and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfv6JiTEL34ANFKbxbL8lQkYbBzPVlgCzhnmnhaF36lPGh0mloYfBV8MB1tv4vxVCGXH3XOkhvx2RR1zEKEZKMY59JI2AJdBglJ8LVUb8SEm2vBw9YDQfxdDR3AeyFTu8x0s8hca078Djxxq7x9Xx2EO3f3J1tHC-gKBcjjzUuYpmO7K4SmuMsLVVFDc-zwfSOhHfnPPD7tGAu6e5B09mzmMOgcIphsjHW55dtHEy8A9K4auRxcEuGnuRldrN56XhDdhOU97W5c2A"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold text-on-surface">Side Plank</h3>
+<span class="text-xs font-bold text-primary-container px-3 py-1 rounded-full bg-primary-container/10">CORE</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Oblique Stabilization</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">drag_handle</span>
+</div>
+</div>
+<!-- Hollow Body Hold -->
+<div class="group flex items-center gap-6 p-5 rounded-xl bg-surface-container hover:bg-surface-bright transition-all duration-300">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Gymnast-style hollow body hold on the floor, showcasing extreme core compression and tension" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn9mED7kESTNv3NDecopB7Or7u0CvJSc9jucwn06nRRfI7x_C0-Ofhz-JauAjitaoF6nfdjwibu3xrQ90q-3go6TA2urzh9VgUXw54yrn9n6KTVSAdBahjjW-rMMsRtZxlRTQxaTyE0X7xmovKUDfNaGaHCc4wXylZl-miWxn_TCABm7rpbChkXK4hjkokrFYRwqDboNaWypNkihkZ9JEHvi8zBi3QxF-xy68j9gejeUh2h4KSe4A-HmqIf9X0kMBvOaH_4zcHKEE"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold text-on-surface">Hollow Body Hold</h3>
+<span class="text-xs font-bold text-primary-container px-3 py-1 rounded-full bg-primary-container/10">CORE</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Gymnastic Compression</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">drag_handle</span>
+</div>
+</div>
+</div>
+<!-- Footer Meta Info -->
+<div class="mt-16 text-center border-t border-outline-variant/10 pt-8">
+<p class="text-on-surface-variant font-label text-sm">Estimated Duration: 12 Minutes</p>
+<p class="text-on-surface-variant/40 text-xs mt-2 font-label">Designed for optimal spinal alignment and deep stabilizer activation.</p>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-200 z-50 bottom-[30px] right-[30px]">
+<span class="material-symbols-outlined text-3xl font-bold">add</span>
+</button>
+</body></html>
